@@ -13,7 +13,7 @@
 
 # shellcheck shell=sh
 
-export SCRIPT_NAME=develInstall
+export SCRIPT_NAME=miscInstall
 export DOTFILE_GIT_REPOS="${DOTFILE_GIT_REPOS:=$HOME/devel/dotfiles}"
 
 export DF_ACTION=install
