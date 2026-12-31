@@ -1,0 +1,7 @@
+Host *
+    AddKeysToAgent yes
+
+Host g2
+    Hostname 10.54.4.189
+    Port 22
+    User grs

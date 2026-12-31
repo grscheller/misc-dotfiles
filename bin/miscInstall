@@ -51,6 +51,10 @@ mintty_files='
     .minttyrc
 '
 
+ssh_config_files='
+    config
+'
+
 remove_items="
     $HOME/devel/venvs
 "
@@ -86,6 +90,9 @@ case "$DF_ACTION" in
 
         # Process .minttyrc file for the MSYS2 environment on Windows
         process_files "$HOME" "$mintty_files" . 0644
+
+        # Process safe .ssh config files
+        process_files "$HOME/.ssh" "$ssh_config_files" ssh 0600
 
         # Remove/report no longer needed files and directories
         remove_items "$remove_items"
